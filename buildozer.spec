@@ -1,0 +1,23 @@
+[app]
+title = WiFi Master Pro
+package.name = wifimasterpro
+package.domain = com.example
+source.dir = .
+source.include_exts = py,kv,png,jpg,atlas,ttf
+version = 0.1.0
+requirements = python3,kivy,pyjnius
+orientation = portrait
+fullscreen = 0
+
+[android]
+android.api = 33
+android.minapi = 23
+android.ndk = 25b
+android.permissions = INTERNET,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,CHANGE_WIFI_STATE,ACCESS_FINE_LOCATION,ACCESS_COARSE_LOCATION,NEARBY_WIFI_DEVICES
+android.accept_sdk_license = True
+android.archs = arm64-v8a, armeabi-v7a
+android.enable_androidx = True
+
+[buildozer]
+log_level = 2
+warn_on_root = 1
